@@ -1,5 +1,7 @@
 # Prozync OfficeOS — System Architecture
 
+> **Design roadmap, not a current implementation inventory.** This document preserves the intended system architecture. The checked-in source currently uses separate `backend/` and `frontend/` packages, Next.js 14, a local storage implementation and a database-backed assistant. See the [root README](../README.md) for verified source layout, setup commands and current limitations.
+
 Internal company platform for Prozync Innovations. This document defines the
 system architecture that the database schema (`schema.prisma`) and all future
 modules are built on top of.
